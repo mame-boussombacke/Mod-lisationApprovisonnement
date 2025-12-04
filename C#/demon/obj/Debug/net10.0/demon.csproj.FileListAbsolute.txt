@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\L3\C#\demon\bin\Debug\net10.0\demon.exe
+C:\Users\hp\Desktop\L3\C#\demon\bin\Debug\net10.0\demon.deps.json
+C:\Users\hp\Desktop\L3\C#\demon\bin\Debug\net10.0\demon.runtimeconfig.json
+C:\Users\hp\Desktop\L3\C#\demon\bin\Debug\net10.0\demon.dll
+C:\Users\hp\Desktop\L3\C#\demon\bin\Debug\net10.0\demon.pdb
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.AssemblyInfo.cs
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.dll
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\refint\demon.dll
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.pdb
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\demon.genruntimeconfig.cache
+C:\Users\hp\Desktop\L3\C#\demon\obj\Debug\net10.0\ref\demon.dll

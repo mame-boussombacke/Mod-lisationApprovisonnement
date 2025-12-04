@@ -1,0 +1,14 @@
+{
+    "name": "user/revision-php",
+    "autoload": {
+        "psr-4": {
+            "APP\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "mame bousso"
+        }
+    ],
+    "require": {}
+}
